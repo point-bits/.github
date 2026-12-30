@@ -8,12 +8,10 @@
 
 <sub>a bit by <a href="https://pointzerosys.com">point</a></sub>
 
-`bits` is an informal collection of small, opinionated software projects from **Point Zero Systems**. They target specific problems, stay low maintenance, and occasionally lean into a dry joke.
-
-
+`bits` collects small software tools from Point Zero Systems. Expect practical tools, dry jokes, and an unnecessarily definitive period.
 ## The bits
 
-| bit | what it does | install |
+| bit | what it does | install once released |
 | --- | --- | --- |
 | [**forked.**](https://github.com/point-bits/forked) | Fork lifecycle, attribution, rebranding, and upstream sync. | `npm i -g @pointbits/forked` |
 | [**slopped.**](https://github.com/point-bits/slopped) | Trash-first cleanup for the debris coding agents leave behind. | `npm i -g @pointbits/slopped` |
@@ -27,7 +25,7 @@
 | [**triggered.**](https://github.com/point-bits/triggered) | Declarative rules that decide which instructions and installs apply to an event. | `npm i -g @pointbits/triggered` |
 | [**contexts.**](https://github.com/point-bits/contexts) | Things you can build: self-contained idea descriptions for people and coding agents. | hand a `CONTEXT.md` to an agent |
 
-**Platforms.** macOS is the initial target. The first releases were stress-tested and release-hardened on macOS. Linux and Windows are in beta: they should mostly work, but they haven't had that pass yet and may not be fully supported.
+macOS is the primary test platform for most bits. Check each project's support notes before using it on Linux or Windows. The assembled. binary runs on Linux x86-64.
 
 ## The idea
 
